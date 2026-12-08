@@ -1,6 +1,4 @@
-
-name: Playwright CI/CD
-
+name: Playwright Tests
 on:
   push:
     branches: [main, master]
