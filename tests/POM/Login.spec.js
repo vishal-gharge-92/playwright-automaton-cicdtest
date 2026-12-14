@@ -23,7 +23,7 @@ test('login test',async({page})=>{
    const adduser= new AddUser(page)
 
    await adduser.setfname("amit kumar")
-   await adduser.setemail("amitkumar@gmail.com")
+   await adduser.setemail("amit1kumar@gmail.com")
    await adduser.setNumber("9857284750")
    await adduser.setcompany("ibm")
    await adduser.setAddress("pune")
